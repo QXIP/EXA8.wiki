@@ -19,7 +19,12 @@ chmod +x ngrok
 ssh -R exa8qxip:22:localhost:22 serveo.net
 ```
 ##### Client
+For modern SSH clients:
 ```
 ssh -J serveo.net root@exa8qxip
+```
+For older SSH clients:
+```
+ssh -o ProxyCommand="ssh -W exa8qxip:22 serveo.net" root@exa8qxip
 ```
 
