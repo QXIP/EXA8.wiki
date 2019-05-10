@@ -14,6 +14,12 @@ chmod +x ngrok
 ```
 
 #### SERVEO
+##### Server
 ```
-ssh -R 22:localhost:22 serveo.net
+ssh -R exa8qxip:22:localhost:22 serveo.net
 ```
+##### Client
+```
+ssh -J serveo.net root@exa8qxip
+```
+
