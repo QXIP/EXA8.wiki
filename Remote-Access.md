@@ -15,5 +15,5 @@ chmod +x ngrok
 
 #### SERVEO
 ```
-ssh -R 80:localhost:22 serveo.net
+ssh -R 22:localhost:22 serveo.net
 ```
