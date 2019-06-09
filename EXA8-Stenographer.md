@@ -1,0 +1,18 @@
+## About
+Stenographer is a packet capture solution which aims to quickly spool all packets to disk, then provide simple, fast access to subsets of those packets on the EXA8.
+
+## Installation
+Installing Stenographer on an embedded system with limited capabilities can be tedious. A full `exa8-rootfs` image is provided for the EXA8 already including a working instance of `stenographer`
+
+## Helpers
+## Service Management
+## Data Management
+### Rotation
+Rotation is defined by the available disk storage in the underlying `stenotype` configuration. Once the free disk quota is exceeded, older files and indices will be rotated and removed progressively.
+
+### Deletion
+By default, Stenographer on the EXA8 stores captured data and indices to path `/mnt/sda/data/stenographer/`. In order to cleanup, stop the `stenographer` service and remove all existing data manually:
+```
+rm -rf /mnt/sda/data/stenographer/IDX0/* 
+rm -rf /mnt/sda/data/stenographer/PKT0/* 
+```
