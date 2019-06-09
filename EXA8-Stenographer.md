@@ -6,6 +6,13 @@ Installing Stenographer on an embedded system with limited capabilities can be t
 
 ## Helpers
 ## Service Management
+Stenographer can be managed as a regular service on the EXA8:
+```
+systemctl start stenographer
+systemctl status stenographer
+systemctl stop stenographer
+```
+
 ## Data Management
 ### Rotation
 Rotation is defined by the available disk storage in the underlying `stenotype` configuration. Once the free disk quota is exceeded, older files and indices will be rotated and removed progressively.
