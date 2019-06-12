@@ -2,6 +2,7 @@
 
 ## Remote SSH Access
 #### NGROK
+NOTE: This method requires a valid ngrok account and login.
 ##### Setup
 ```
 wget https://bin.equinox.io/a/nmkK3DkqZEB/ngrok-2.2.8-linux-arm64.zip
