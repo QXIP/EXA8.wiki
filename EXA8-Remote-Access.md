@@ -17,6 +17,8 @@ chmod +x ngrok
 #### SERVEO
 This method does not require an account or authentication.
 
+*Replace `exa8qxip` with your own unique key!*
+
 ##### Server
 ```
 ssh -R exa8qxip:22:localhost:22 serveo.net
