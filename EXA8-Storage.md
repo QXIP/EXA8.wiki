@@ -50,7 +50,8 @@ boot
 #### Boot from USB
 To temporarily boot your OS from USB w/o saving settings, use the following example:
 ```
-setenv bootargs "bootargs=console=ttyAMA0,115200n8 earlycon=pl011,0x87e028000000 debug maxcpus=4 rootwait rootfstype=ext4 rw root=/dev/sda2 coherent_pool=16M"
+setenv bootargs "bootargs=console=ttyAMA0,115200n8 earlycon=pl011,0x87e028000000 debug maxcpus=4 rootwait rootfstype=ext4 rw root=/dev/sdb2 coherent_pool=16M"
+setenv rootdev /dev/sdb2
 boot
 ```
 
