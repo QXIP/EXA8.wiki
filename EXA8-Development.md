@@ -69,4 +69,10 @@ dpkg -i ./linux-headers-*
 ```
 ln -s /lib/modules/4.14.11-041411-generic /lib/modules/4.14.11-svn258
 ```
+```
+cd /lib/modules/4.14.11-041411-generic/build
+make headers_check
+make headers_install
+make scripts
+```
 
