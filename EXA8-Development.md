@@ -55,3 +55,18 @@ Last but not least, copy the generated package the the mounted directory on the 
 ```
 cp -v *.deb /tmp/build
 ```
+
+
+## KERNEL SOURCES
+The EXA8 Ubuntu distribution ships w/ kernel `4.14.11-svn258` and no Headers. In order to compile modules:
+```
+wget https://kernel.ubuntu.com/~kernel-ppa/mainline/v4.14.11/linux-headers-4.14.11-041411_4.14.11-041411.201801022143_all.deb
+wget https://kernel.ubuntu.com/~kernel-ppa/mainline/v4.14.11/linux-headers-4.14.11-041411-generic_4.14.11-041411.201801022143_arm64.deb
+```
+```
+dpkg -i ./linux-headers-*
+```
+```
+ln -s /lib/modules/4.14.11-041411-generic /lib/modules/4.14.11-svn258
+```
+
