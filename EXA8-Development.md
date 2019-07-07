@@ -77,3 +77,23 @@ make headers_install
 make scripts
 ```
 
+## Package Editing
+In case of need, packages and their dependecies can be edited as follows:
+##### Unpack deb
+```
+ar x golden-linux.deb (will create i.e. three files: debian-binary control.tar.gz data.tar.gz)
+```
+##### Unpack control archive: 
+```
+tar xzf control.tar.gz (will create: postinst postrm preinst prerm md5sums control)
+```
+##### Fix dependencies in control 
+(use a text editor)
+##### Repack control.tar.gz: 
+```
+tar c {post,pre}{inst,rm} md5sums control | gzip -c > control.tar.gz
+```
+##### Repack deb _(order important!)_
+```
+ar rcs newpackage.deb debian-binary control.tar.gz data.tar.gz 
+```
