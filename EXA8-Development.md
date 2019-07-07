@@ -80,12 +80,14 @@ make scripts
 ## Package Editing
 In case of need, packages and their dependecies can be edited as follows:
 ##### Unpack deb
+Command will create i.e. three files: `debian-binary control.tar.gz data.tar.gz`
 ```
-ar x golden-linux.deb (will create i.e. three files: debian-binary control.tar.gz data.tar.gz)
+ar x golden-linux.deb
 ```
 ##### Unpack control archive: 
+command will create: `postinst postrm preinst prerm md5sums control`
 ```
-tar xzf control.tar.gz (will create: postinst postrm preinst prerm md5sums control)
+tar xzf control.tar.gz 
 ```
 ##### Fix dependencies in control 
 (use a text editor)
