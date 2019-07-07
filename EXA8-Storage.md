@@ -55,3 +55,9 @@ setenv rootdev /dev/sdb2
 boot
 ```
 
+###### Optimize EXT4 for Solid-State and USB Devices
+```
+tune2fs -o journal_data_writeback /dev/sdb2
+tune2fs -m 0 /dev/sdb2
+tune2fs -O ^has_journal /dev/sdb2
+```
