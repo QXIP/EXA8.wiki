@@ -71,7 +71,7 @@ ln -s /lib/modules/4.14.11-041411-generic /lib/modules/4.14.11-svn258
 ```
 ```
 cd /lib/modules/4.14.11-041411-generic/build
-sed -i '/CONFIGS_SECURITY_SELINUX/d` ./scripts/Makefile﻿
+sed -i '/CONFIGS_SECURITY_SELINUX/d' ./scripts/Makefile﻿
 make headers_check
 make headers_install
 make scripts
