@@ -2,8 +2,6 @@
 
 # CUBRO EXA8
 This project is part of the [Cubro EXA8 Contest](https://www.cubro.com/en/about-us/exa8-contest/)
-
-    The Cubro EXA8 is an affordable and high-performance hardware platform designed with network visibility and monitoring applications foremost in mind. At the heart of the EXA8 is a 4-core ARM CPU paired with 16GB of DDR4 RAM. The front panel of the EXA8 features 8 copper ports, 2 x 1/10G SFP+ ports, as well as a management and console interfaces. 
  
 # EXA8 + NTOPNG + InfluxDB
 This guide will assist installing NTOPNG and the InfluxDB TICK Stack on the Cubro EXA8
