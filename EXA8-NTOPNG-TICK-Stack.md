@@ -3,7 +3,7 @@
 # CUBRO EXA8
 This project is part of the Open-Source [Cubro EXA8 Contest](https://www.cubro.com/en/about-us/exa8-contest/)
 
-Authors: [kyrol]((https://github.com/kyrol), [lmangani](https://github.com/lmangani)
+Authors: [kyrol](https://github.com/kyrol), [lmangani](https://github.com/lmangani)
  
 # EXA8 + NTOPNG + InfluxDB
 This guide will assist installing NTOPNG and the InfluxDB TICK Stack on the Cubro EXA8
