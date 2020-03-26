@@ -39,4 +39,4 @@ apt install ntopng
   * Configure Resolution to `10s` or `1m`
   * Save
 
-<img src="https://i.imgur.com/AqUKXvP.png" width=300>
+<img src="https://i.imgur.com/AqUKXvP.png" width=600>
