@@ -12,7 +12,7 @@ Install the QXIP EXA8 Repository for Ubuntu:
 curl -s https://packagecloud.io/install/repositories/qxip/cubro-pub/script.deb.sh | sudo bash
 ```
 
-## INFLUX TICK STACK 1.7
+## Influx TICK Stack
 ### Setup
 Install the TICK Stack EXA8 bundle package for arm64:
 ```
@@ -20,17 +20,19 @@ sudo apt-get install tick-exa8
 ```
 
 ### Configuration
-* Browse to port 8888 and configure Chronograf with defaults
+* Browse to  `EXA8_IP` port 8888 and configure Chronograf with defaults
   * Add New Connection _(no changes)_
   * Skip Importing Dashboards _(no changes)_
   * Add Kapacitor Connection _(no changes)_
 
-## NTOPNG
+## NTOP ntopng 
 ### Setup
 Install the latest ntopng 4.x EXA8 package for arm64:
 ```
 apt install ntopng
 ```
+* Browse to `EXA8_IP`/ntopng
+<img src="https://i.imgur.com/76zcYUu.png" width=600>
 
 ### Configuration
 * Browse to Settings > Preferences > Timeseries
@@ -40,3 +42,7 @@ apt install ntopng
   * Save
 
 <img src="https://i.imgur.com/AqUKXvP.png" width=600>
+
+## Enjoy!
+Your EXA8 is now ready to rock with ntopng and the InfluxDB stack
+<img src="https://i.imgur.com/VMLgYqM.png" width=600>
