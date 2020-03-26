@@ -1,0 +1,40 @@
+<img src="https://www.cubro.com/wp-content/uploads/Tapping-Aggregation_2-e1575456871946.png" width=300>
+
+# EXA8
+This guide will assist installing NTOPNG and the InfluxDB TICK Stack on the Cubro EXA8
+
+<img src="https://camo.githubusercontent.com/58e2a1ecfff62d8ecc9d74633bd1013f26e06cba/687474703a2f2f7777772e6e746f702e6f72672f77702d636f6e74656e742f75706c6f6164732f323031352f30352f6e746f702e706e67" width=200> 
+<img src="https://www.influxdata.com/wp-content/uploads/influx-regular-black.jpg" width=200>
+
+## QXIP Repo
+Install the QXIP EXA8 Repository for Ubuntu:
+```
+curl -s https://packagecloud.io/install/repositories/qxip/cubro-pub/script.deb.sh | sudo bash
+```
+
+## INFLUX TICK STACK 1.7
+### Setup
+Install the TICK Stack EXA8 bundle package for arm64:
+```
+sudo apt-get install tick-exa8
+```
+
+### Configuration
+* Browse to port 8888 and configure Chronograf with defaults
+  * Add New Connection _(no changes)_
+  * Skip Importing Dashboards _(no changes)_
+  * Add Kapacitor Connection _(no changes)_
+
+## NTOPNG
+### Setup
+Install the latest ntopng 4.x EXA8 package for arm64:
+```
+apt install ntopng
+```
+
+### Configuration
+* Browse to Settings > Preferences > Timeseries
+  * Enable InfluxDB driver
+  * Configure URL `http://127.0.0.1:8086`
+  * Configure Resolution to `10s` or `1m`
+  * Save
