@@ -38,3 +38,5 @@ apt install ntopng
   * Configure URL `http://127.0.0.1:8086`
   * Configure Resolution to `10s` or `1m`
   * Save
+
+<img src="https://i.imgur.com/AqUKXvP.png" width=300>
