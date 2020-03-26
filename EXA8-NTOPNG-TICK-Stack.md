@@ -56,10 +56,10 @@ systemctl restart ntopng
   * Enable InfluxDB driver
   * Configure URL `http://127.0.0.1:8086`
   * Configure Resolution to `10s` or `1m`
-  * Save
+  * Save the configuration
 
 <img src="https://i.imgur.com/AqUKXvP.png" width=600>
 
-## Enjoy!
+## Enjoy!!!
 Your EXA8 is now ready to rock with ntopng and the InfluxDB stack
 <img src="https://i.imgur.com/VMLgYqM.png" width=600>
