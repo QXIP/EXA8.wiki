@@ -1,12 +1,13 @@
 <img src="https://www.cubro.com/wp-content/uploads/Tapping-Aggregation_2-e1575456871946.png" width=300>
 
 # CUBRO EXA8
+
+<img src="https://camo.githubusercontent.com/58e2a1ecfff62d8ecc9d74633bd1013f26e06cba/687474703a2f2f7777772e6e746f702e6f72672f77702d636f6e74656e742f75706c6f6164732f323031352f30352f6e746f702e706e67" width=150> 
+<img src="https://www.influxdata.com/wp-content/uploads/influx-regular-black.jpg" width=200>
+
 This project is part of the Open-Source [Cubro EXA8 Contest](https://www.cubro.com/en/about-us/exa8-contest/)
 
 Authors: [kYroL01](https://github.com/kYroL01), [lmangani](https://github.com/lmangani)
- 
-<img src="https://camo.githubusercontent.com/58e2a1ecfff62d8ecc9d74633bd1013f26e06cba/687474703a2f2f7777772e6e746f702e6f72672f77702d636f6e74656e742f75706c6f6164732f323031352f30352f6e746f702e706e67" width=150> 
-<img src="https://www.influxdata.com/wp-content/uploads/influx-regular-black.jpg" width=200>
 
 # EXA8 + NTOPNG + InfluxDB
 This guide will assist installing NTOPNG and the InfluxDB TICK Stack on the Cubro EXA8
