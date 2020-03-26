@@ -2,9 +2,6 @@
 
 # CUBRO EXA8
 
-<img src="https://camo.githubusercontent.com/58e2a1ecfff62d8ecc9d74633bd1013f26e06cba/687474703a2f2f7777772e6e746f702e6f72672f77702d636f6e74656e742f75706c6f6164732f323031352f30352f6e746f702e706e67" width=150> 
-<img src="https://www.influxdata.com/wp-content/uploads/influx-regular-black.jpg" width=200>
-
 This project is part of the Open-Source [Cubro EXA8 Contest](https://www.cubro.com/en/about-us/exa8-contest/)
 
 Authors: [kYroL01](https://github.com/kYroL01), [lmangani](https://github.com/lmangani)
@@ -26,6 +23,7 @@ curl -s https://packagecloud.io/install/repositories/qxip/cubro-pub/script.deb.s
 ```
 
 ## Influx TICK Stack
+<img src="https://www.influxdata.com/wp-content/uploads/influx-regular-black.jpg" width=200>
 ### Setup
 Install the TICK Stack EXA8 bundle package for arm64:
 ```
@@ -40,6 +38,7 @@ sudo apt-get install tick-exa8
   * Click `Finish`
 
 ## NTOP ntopng 
+<img src="https://camo.githubusercontent.com/58e2a1ecfff62d8ecc9d74633bd1013f26e06cba/687474703a2f2f7777772e6e746f702e6f72672f77702d636f6e74656e742f75706c6f6164732f323031352f30352f6e746f702e706e67" width=150> 
 ### Setup
 Install the latest ntopng 4.x EXA8 package for arm64:
 ```
