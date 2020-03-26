@@ -21,16 +21,19 @@ sudo apt-get install tick-exa8
 
 ### Configuration
 * Browse to  `EXA8_IP` port 8888 and configure Chronograf with defaults
-  * Add New Connection _(no changes)_
-  * Skip Importing Dashboards _(no changes)_
-  * Add Kapacitor Connection _(no changes)_
+  * Click `Add New Connection` _(no changes)_
+  * Click `Next` to skip importing Dashboards
+  * Click `Continue` to add Kapacitor Connection _(no changes)_
+  * Click `Finish`
 
 ## NTOP ntopng 
 ### Setup
 Install the latest ntopng 4.x EXA8 package for arm64:
 ```
 apt install ntopng
+systemctl restart ntopng
 ```
+
 * Browse to `EXA8_IP`/ntopng
 <img src="https://i.imgur.com/76zcYUu.png" width=600>
 
