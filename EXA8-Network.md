@@ -95,3 +95,26 @@ ifconfig lan2 up
 ifconfig br0 up
 ifconfig br1 up
 ```
+
+
+# Disable DPDK Network Driver
+
+* Thanks to @pstavirs for this contribution
+
+Dump the current value of the uboot fdt_update variable:
+```
+$ sudo fw_printenv | grep fdt_update
+fdt_update=fdt adds ${fdtcontroladdr};fdt resize 4096;fdt set /soc/pci/mrml-bridge0/mdio-nexus/mdio1 phandle <0x4e>;fdt set /soc/pci/mrml-bridge0/mdio-nexus/mdio1/switch0 status disabled;fdt mknode / switch;fdt set /switch compatible marvell,mvmdio-uio;fdt set /switch status okay;fdt set /switch mii-bus <0x4e>
+```
+
+The above output might be different. The important thing to note is the `/soc/pci/mrml-bridge0/mdio-nexus/mdio1/switch0` which is the device that the kernel has a driver for is set to status disabled and /switch (Cubro proprietary driver) is set to status okay. We need to swap the status for those two devices:
+
+To do that, update that variable -
+
+```
+$ sudo fw_setenv fdt_update fdt adds ${fdtcontroladdr};fdt resize 4096;fdt set /soc/pci/mrml-bridge0/mdio-nexus/mdio1 phandle <0x4e>;fdt set /soc/pci/mrml-bridge0/mdio-nexus/mdio1/switch0 status okay;fdt mknode / switch;fdt set /switch compatible marvell,mvmdio-uio;fdt set /switch status disabled;fdt set /switch mii-bus <0x4e>
+```
+
+Reboot the device and use `sudo fw_printenv | grep fdt_update` to verify that the change is reflected.
+
+Use ifconfig -a to verify that the lan[1-8] devices are created. If they are down, use `ifconfig lan[1-8] up` to enable them. You will also need to enable the CPU port `ifconfig enp5s0f1 up` for the `lan[1-8]` devices to come up.
