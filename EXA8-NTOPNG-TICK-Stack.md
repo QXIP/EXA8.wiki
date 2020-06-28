@@ -72,6 +72,8 @@ systemctl restart ntopng
 ## Enjoy!!!
 Your EXA8 is now ready to rock with ntopng and the InfluxDB stack
 
+<img src="https://i.imgur.com/VMLgYqM.png" width=700>
+
 ### Installing Grafana
 If you prefer using Grafana instead of Chronograf, follow the next steps:
 ```
@@ -80,5 +82,4 @@ wget https://dl.grafana.com/oss/release/grafana_7.0.4_arm64.deb
 sudo dpkg -i grafana_7.0.4_arm64.deb
 ```
 
-
-<img src="https://i.imgur.com/VMLgYqM.png" width=700>
+<img src="https://grafana.com/static/img/grafana/redesign-dashboard_home.png" width=700>
