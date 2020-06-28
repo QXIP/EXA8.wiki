@@ -82,4 +82,16 @@ wget https://dl.grafana.com/oss/release/grafana_7.0.4_arm64.deb
 sudo dpkg -i grafana_7.0.4_arm64.deb
 ```
 
+Configure the Grafana port in `/etc/grafana/grafana.ini`
+```
+# The http port  to use
+http_port = 3333
+```
+
+Apply the changes and start the service:
+```
+systemctl daemon-reload
+systemctl enable grafana-server
+systemctl start grafana-server
+```
 <img src="https://grafana.com/static/img/grafana/redesign-dashboard_home.png" width=700>
