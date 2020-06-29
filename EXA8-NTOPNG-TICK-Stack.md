@@ -84,7 +84,7 @@ sudo dpkg -i grafana_7.0.4_arm64.deb
 
 Configure the Grafana port in `/etc/grafana/grafana.ini`
 ```
-# The http port  to use
+# The http port to use
 http_port = 3333
 ```
 
